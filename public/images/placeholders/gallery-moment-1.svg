@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 580" width="840" height="580" role="img" aria-label="Gallery Event Moments Placeholder 1">
+  <defs>
+    <linearGradient id="gm1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3156D9"/>
+      <stop offset="50%" stop-color="#278FDF"/>
+      <stop offset="100%" stop-color="#EF78B9"/>
+    </linearGradient>
+    <filter id="gmb"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <rect width="840" height="580" fill="#FFF9F5"/>
+  <g filter="url(#gmb)">
+    <path d="M0 390 Q240 210 460 320 T840 220 L840 580 L0 580 Z" fill="url(#gm1)" opacity="0.74"/>
+    <circle cx="240" cy="200" r="110" fill="#8B70DF" opacity="0.62"/>
+    <circle cx="620" cy="180" r="85" fill="#EF78B9" opacity="0.65"/>
+  </g>
+</svg>
