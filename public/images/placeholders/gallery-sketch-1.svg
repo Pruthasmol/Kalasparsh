@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" width="680" height="680" role="img" aria-label="Gallery Sketch Placeholder 1">
+  <defs>
+    <filter id="gs1b"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <rect width="680" height="680" fill="#FFF9F5"/>
+  <g filter="url(#gs1b)">
+    <circle cx="240" cy="250" r="150" fill="#C7A5EE" opacity="0.48"/>
+    <circle cx="430" cy="430" r="140" fill="#278FDF" opacity="0.35"/>
+  </g>
+  <path d="M120 510 L210 210 L350 430 L450 180 L560 490" stroke="#191727" stroke-width="2.5" fill="none" opacity="0.75"/>
+  <circle cx="350" cy="260" r="120" stroke="#3156D9" stroke-width="1.8" fill="none" stroke-dasharray="6 6" opacity="0.7"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 840" width="640" height="840" role="img" aria-label="Gallery Sketch Placeholder 2">
+  <defs>
+    <filter id="gs2b"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="640" height="840" fill="#FFF9F5"/>
+  <g filter="url(#gs2b)">
+    <ellipse cx="320" cy="400" rx="190" ry="270" fill="#C7A5EE" opacity="0.45"/>
+    <ellipse cx="360" cy="320" rx="130" ry="180" fill="#278FDF" opacity="0.3"/>
+  </g>
+  <path d="M190 650 C180 430, 310 380, 310 210 C310 380, 450 430, 440 650" stroke="#191727" stroke-width="2.6" fill="none" opacity="0.78"/>
+</svg>

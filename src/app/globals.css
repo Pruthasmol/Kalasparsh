@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-watercolor: #278FDF;
+  --color-royal: #3156D9;
+  --color-purple: #8B70DF;
+  --color-pink: #EF78B9;
+  --color-lavender: #C7A5EE;
+  --color-warmwhite: #FFF9F5;
+  --color-ink: #191727;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: #FFF9F5;
+  color: #191727;
+}
+
+/* Subtle fine-art paper texture overlay */
+.paper-grain {
+  background-image: radial-gradient(rgba(25, 23, 39, 0.035) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+/* Editorial scrapbook tape detail */
+.washi-tape {
+  background: linear-gradient(
+    135deg,
+    rgba(199, 165, 238, 0.55) 0%,
+    rgba(39, 143, 223, 0.42) 55%,
+    rgba(239, 120, 185, 0.48) 100%
+  );
+  backdrop-filter: blur(4px);
+}
+
+/* Watercolor soft glow */
+.watercolor-wash {
+  background:
+    radial-gradient(48% 48% at 15% 20%, rgba(39, 143, 223, 0.14) 0%, transparent 72%),
+    radial-gradient(42% 42% at 88% 22%, rgba(239, 120, 185, 0.13) 0%, transparent 70%),
+    radial-gradient(45% 45% at 55% 88%, rgba(139, 112, 223, 0.14) 0%, transparent 72%);
+}
+
+/* Masonry column spacing helper */
+.masonry-grid {
+  column-gap: 1.5rem;
+}
