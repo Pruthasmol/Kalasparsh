@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="KALASPARSH Intro Video Poster">
+  <defs>
+    <linearGradient id="hp1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#278FDF"/>
+      <stop offset="50%" stop-color="#3156D9"/>
+      <stop offset="100%" stop-color="#8B70DF"/>
+    </linearGradient>
+    <filter id="hpb"><feGaussianBlur stdDeviation="45"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="#FFF9F5"/>
+  <g filter="url(#hpb)">
+    <circle cx="420" cy="360" r="320" fill="url(#hp1)" opacity="0.22"/>
+    <circle cx="1180" cy="480" r="340" fill="#EF78B9" opacity="0.16"/>
+    <circle cx="820" cy="240" r="240" fill="#C7A5EE" opacity="0.22"/>
+  </g>
+</svg>

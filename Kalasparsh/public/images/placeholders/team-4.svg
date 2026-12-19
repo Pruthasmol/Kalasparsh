@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" width="600" height="680" role="img" aria-label="Abstract Watercolor Placeholder 04">
+  <defs>
+    <linearGradient id="awt4a" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EF78B9"/>
+      <stop offset="55%" stop-color="#8B70DF"/>
+      <stop offset="100%" stop-color="#3156D9"/>
+    </linearGradient>
+    <filter id="awt4blur"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <rect width="600" height="680" fill="#FFF9F5"/>
+  <g filter="url(#awt4blur)">
+    <circle cx="300" cy="290" r="205" fill="url(#awt4a)" opacity="0.72"/>
+    <ellipse cx="200" cy="480" rx="160" ry="120" fill="#278FDF" opacity="0.58"/>
+    <circle cx="440" cy="470" r="115" fill="#C7A5EE" opacity="0.7"/>
+  </g>
+  <path d="M120 520 Q300 370 480 200" stroke="#191727" stroke-width="2.2" stroke-opacity="0.4" fill="none"/>
+</svg>

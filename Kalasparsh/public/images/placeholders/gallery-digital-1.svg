@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 580" width="840" height="580" role="img" aria-label="Gallery Digital Art Placeholder 1">
+  <defs>
+    <linearGradient id="gd1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B70DF"/>
+      <stop offset="50%" stop-color="#EF78B9"/>
+      <stop offset="100%" stop-color="#3156D9"/>
+    </linearGradient>
+    <filter id="gd1b"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <rect width="840" height="580" fill="#191727"/>
+  <g filter="url(#gd1b)">
+    <circle cx="300" cy="270" r="190" fill="url(#gd1)" opacity="0.85"/>
+    <circle cx="560" cy="300" r="170" fill="#278FDF" opacity="0.7"/>
+  </g>
+  <rect x="130" y="100" width="580" height="380" rx="28" fill="none" stroke="#FFF9F5" stroke-opacity="0.3" stroke-width="1.8"/>
+</svg>
